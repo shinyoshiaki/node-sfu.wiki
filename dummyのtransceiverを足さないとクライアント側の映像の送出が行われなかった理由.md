@@ -1,0 +1,3 @@
+SFUが最初にDataChannelしかChannelを張らなかったから。
+当時のweriftの仕様的にSCTPのみしか利用しない場合はDTLS-SRTPを無効にしていた。
+最シグナリングする際に、既存のDTLSを使い回すため、MediaChannelを追加してもDTLS-SRTPの鍵交換が行われていないため、映像が来なかった
